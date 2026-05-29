@@ -544,7 +544,7 @@ export default function Page() {
               live demo
             </span>
             <a
-              href="https://github.com/0CCHacker"
+              href="https://github.com/huynhchitai"
               className="font-mono text-[0.65rem] text-muted hover:text-ink transition-colors"
             >
               Tai Huynh

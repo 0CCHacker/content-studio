@@ -326,8 +326,8 @@ export default function HowItWorks() {
           </p>
           <div className="flex gap-4">
             {[
-              { label: 'Tai Huynh', href: 'https://github.com/0CCHacker' },
-              { label: 'github', href: 'https://github.com/0CCHacker' },
+              { label: 'Tai Huynh', href: 'https://github.com/huynhchitai' },
+              { label: 'github', href: 'https://github.com/huynhchitai' },
               { label: 'email', href: 'mailto:huynhchitai.070306@gmail.com' },
             ].map((l) => (
               <a

@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   title: 'Content Studio — AI Content Generation | Tai Huynh',
   description:
     'Give a brief, get SEO blog posts, product descriptions, and social copy in your brand voice. Powered by Gemini 2.5 Flash with live streaming.',
-  authors: [{ name: 'Tai Huynh', url: 'https://github.com/0CCHacker' }],
+  authors: [{ name: 'Tai Huynh', url: 'https://github.com/huynhchitai' }],
   keywords: ['AI content', 'blog post generator', 'product description', 'social media copy', 'Gemini AI'],
   openGraph: {
     title: 'Content Studio — AI-Powered Content Generation',

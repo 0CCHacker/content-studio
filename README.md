@@ -2,7 +2,7 @@
 
 > Give a brief — get SEO blog posts, product descriptions, and social copy, in your brand voice.
 
-> Portfolio Project #8 · [Tai Huynh](https://github.com/0CCHacker)
+> Portfolio Project #8 · [Tai Huynh](https://github.com/huynhchitai)
 
 ---
 
